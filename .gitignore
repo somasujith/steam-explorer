@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/
+features/
+outputs/
+*.parquet
+*.npy
+*.npz
+metadata.csv
+sample.csv
+failed.csv
+neighbors_*.png

@@ -1,0 +1,13 @@
+datasets
+pandas
+pyarrow
+requests
+pillow
+tqdm
+numpy
+scipy
+scikit-learn
+open_clip_torch
+sentence-transformers
+gradio
+streamlit
