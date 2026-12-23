@@ -77,6 +77,7 @@ covers 57.0%, descriptions 70.3%, random 41.4%.
 ## AI use and collaboration
 | Tool | How it was used | What was checked or modified |
 |---|---|---|
-| Claude | Planning, code for the pipeline and both apps, explanation of results, README draft | _Fill in: what you ran, read, verified or changed_ |
+| Claude | Planning, code for the pipeline and both apps, explanation of results, README, report draft | _I ran each script on my own computer, first on a 2,000-game sample and then on all games; I used both apps, looked through the grids and took the screenshots myself; the observations in Section 5 come from my screenshots and the numbers printed by the scripts; I wrote the motivation and chose the dataset and question; Applied the adult filter, vide coded the coding and modified it multiple times according to the need, etc._ |
 
-Collaborators: _none
+
+Collaborators: none
