@@ -8,7 +8,9 @@ their genres and descriptions? This project compares cover, description and genr
 similarity across about 141,000 games.
 
 ## Screenshots
-_To be added: Gradio app, Streamlit app, random vs similarity grid, key findings._
+
+<img width="1918" height="867" alt="image" src="https://github.com/user-attachments/assets/1bf8601c-03de-4833-a883-595d29b8d331" />
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/c6a8cdfd-5ebc-4a70-a837-747e89753e1a" />
 
 ## Dataset
 - **Name:** Steam Games Dataset (FronkonGames)
