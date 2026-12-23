@@ -77,4 +77,4 @@ covers 57.0%, descriptions 70.3%, random 41.4%.
 |---|---|---|
 | Claude | Planning, code for the pipeline and both apps, explanation of results, README draft | _Fill in: what you ran, read, verified or changed_ |
 
-Collaborators: _none, or add names and contributions_
+Collaborators: _none
