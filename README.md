@@ -71,8 +71,8 @@ covers 57.0%, descriptions 70.3%, random 41.4%.
 - The adult-content filter is incomplete: some explicit covers remain.
 
 ## Report and video
-- Report: _link to be added_
-- YouTube showcase (about 3 minutes): _link to be added_
+- Report: _https://drive.google.com/file/d/1eekvAwrb79Zbt0xrG3xzCK5pOte8cRrU/view?usp=sharing_
+- YouTube showcase (about 3 minutes): _https://youtu.be/0W_bBKBAzyI_
 
 ## AI use and collaboration
 | Tool | How it was used | What was checked or modified |
